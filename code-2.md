@@ -1,0 +1,1 @@
+this code uses if and else condition to let us know if the person is senior citizen or not 
